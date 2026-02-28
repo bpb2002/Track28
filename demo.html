@@ -1,0 +1,1052 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Track28 · Interactive demo</title>
+    <link
+      rel="preconnect"
+      href="https://fonts.gstatic.com"
+      crossorigin="anonymous"
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="page">
+      <header class="site-header">
+        <div class="shell nav-shell">
+          <a href="index.html" class="brand">
+            <span class="brand-mark">
+              <img
+                src="Images/Logo.png"
+                alt="Track28 logo"
+                class="brand-mark-logo"
+              />
+            </span>
+            <span class="brand-text">
+              <span class="brand-name">Track28</span>
+              <span class="brand-tagline">Cycle-aware wellness</span>
+            </span>
+          </a>
+          <nav class="nav">
+            <a href="index.html" class="nav-link">Overview</a>
+            <a href="how-it-works.html" class="nav-link">How it works</a>
+            <a href="pricing.html" class="nav-link">Pricing</a>
+            <a href="demo.html" class="nav-link nav-link-active">Demo</a>
+          </nav>
+        </div>
+      </header>
+
+      <main>
+        <section class="hero hero-subpage">
+          <div class="shell hero-shell">
+            <div class="hero-content">
+              <p class="hero-eyebrow">Interactive demo</p>
+              <h1 class="hero-title-subpage">
+                Try Track28 Daily Flow
+              </h1>
+              <p class="hero-tagline">
+                The personalized wellness engine that aligns a woman’s life with
+                her hormonal rhythm.
+              </p>
+              <p class="hero-description">
+                Walk through a guided preview of how Track28 uses your cycle,
+                training and nutrition data to tailor each day.
+              </p>
+              <div class="hero-actions">
+                <button class="btn btn-primary" data-goto-screen="1">
+                  Start inside the demo phone
+                </button>
+              </div>
+              <p class="hero-footnote">
+                Product preview only. Track28 does not replace professional
+                medical advice.
+              </p>
+            </div>
+
+            <div class="hero-card">
+              <div class="hero-card-inner demo-iphone-wrapper">
+                <div class="demo-phone">
+                  <div class="demo-phone-notch"></div>
+                  <div class="demo-phone-screen" id="demo-screen">
+                    <!-- Screen 1 – Welcome -->
+                    <section
+                      class="demo-screen demo-screen-active demo-screen-welcome"
+                      data-screen="1"
+                    >
+                      <header class="demo-screen-header demo-screen-header-center">
+                        <div class="demo-logo-circle">
+                          <img src="Images/Logo.png" alt="Track28 logo" />
+                        </div>
+                      </header>
+                      <div class="demo-screen-body">
+                        <p class="demo-eyebrow">Welcome</p>
+                        <h2 class="demo-title">Track28</h2>
+                        <p class="demo-subtitle">
+                          The personalized wellness engine that aligns a woman’s
+                          life with her hormonal rhythm.
+                        </p>
+                        <ul class="demo-bullet-list">
+                          <li>Cycle-aware training &amp; nutrition plans.</li>
+                          <li>Daily energy &amp; productivity guidance.</li>
+                          <li>Designed specifically for women’s physiology.</li>
+                        </ul>
+                        <div class="demo-actions-vertical">
+                          <button
+                            class="btn btn-primary btn-fullwidth"
+                            data-next-screen="2"
+                          >
+                            Start the demo
+                          </button>
+                        </div>
+                      </div>
+                    </section>
+
+                    <!-- Screen 2 – Choose track -->
+                    <section class="demo-screen" data-screen="2">
+                      <header class="demo-screen-header">
+                        <p class="demo-eyebrow">Step 1 · Focus</p>
+                        <h2 class="demo-title-small">Choose your track</h2>
+                        <p class="demo-subtitle">
+                          For this demo, you’ll explore Daily Flow. Fertility
+                          and Vitality are coming next.
+                        </p>
+                      </header>
+                      <div class="demo-screen-body demo-screen-body-scroll">
+                        <div class="track-grid">
+                          <button
+                            class="track-card"
+                            type="button"
+                            data-track="daily-flow"
+                          >
+                            <span class="track-pill track-pill-primary"
+                              >Available</span
+                            >
+                            <h3 class="track-title">Daily Flow</h3>
+                            <p class="track-text">
+                              Align your daily energy, training and focus with
+                              your cycle.
+                            </p>
+                          </button>
+
+                          <button
+                            class="track-card track-card-disabled"
+                            type="button"
+                            data-track="fertility"
+                            data-disabled="true"
+                          >
+                            <span class="track-pill track-pill-soft"
+                              >Coming soon</span
+                            >
+                            <h3 class="track-title">Fertility</h3>
+                            <p class="track-text">
+                              Pre-conception support built around your hormonal
+                              rhythm.
+                            </p>
+                          </button>
+
+                          <button
+                            class="track-card track-card-disabled"
+                            type="button"
+                            data-track="vitality"
+                            data-disabled="true"
+                          >
+                            <span class="track-pill track-pill-soft"
+                              >Coming soon</span
+                            >
+                            <h3 class="track-title">Vitality</h3>
+                            <p class="track-text">
+                              Support around menopause and hormonal transitions.
+                            </p>
+                          </button>
+                        </div>
+
+                        <div class="demo-actions-vertical">
+                          <button
+                            class="btn btn-primary btn-fullwidth"
+                            data-next-screen="3"
+                          >
+                            Continue with Daily Flow
+                          </button>
+                        </div>
+                      </div>
+                    </section>
+
+                    <!-- Screen 3 – Initial data -->
+                    <section class="demo-screen" data-screen="3">
+                      <header class="demo-screen-header">
+                        <p class="demo-eyebrow">Step 2 · Your baseline</p>
+                        <h2 class="demo-title-small">
+                          Tell Track28 about you
+                        </h2>
+                        <p class="demo-subtitle">
+                          In the real app, these inputs help tailor your plans
+                          from day one.
+                        </p>
+                      </header>
+                      <div class="demo-screen-body demo-screen-body-scroll">
+                        <div class="demo-section">
+                          <h3 class="demo-section-title">About you</h3>
+                          <div class="demo-field-grid">
+                            <label class="demo-field">
+                              <span class="demo-field-label">First name</span>
+                              <input
+                                class="demo-input"
+                                type="text"
+                                placeholder="Sofia"
+                              />
+                            </label>
+                            <label class="demo-field">
+                              <span class="demo-field-label">Last name</span>
+                              <input
+                                class="demo-input"
+                                type="text"
+                                placeholder="Lopez"
+                              />
+                            </label>
+                            <label class="demo-field">
+                              <span class="demo-field-label">Age</span>
+                              <input
+                                class="demo-input"
+                                type="number"
+                                min="16"
+                                max="60"
+                                placeholder="29"
+                              />
+                            </label>
+                            <label class="demo-field">
+                              <span class="demo-field-label">Weight (kg)</span>
+                              <input
+                                class="demo-input"
+                                type="number"
+                                placeholder="62"
+                              />
+                            </label>
+                            <label class="demo-field">
+                              <span class="demo-field-label">Height (cm)</span>
+                              <input
+                                class="demo-input"
+                                type="number"
+                                placeholder="168"
+                              />
+                            </label>
+                          </div>
+                        </div>
+
+                        <div class="demo-section">
+                          <h3 class="demo-section-title">Health &amp; meds</h3>
+                                  <div class="demo-field-grid">
+                            <label class="demo-field">
+                              <span class="demo-field-label"
+                                >Allergies</span
+                              >
+                              <input
+                                class="demo-input"
+                                type="text"
+                                placeholder="e.g. gluten, lactose"
+                              />
+                            </label>
+                            <label class="demo-field">
+                              <span class="demo-field-label"
+                                >Conditions</span
+                              >
+                              <input
+                                class="demo-input"
+                                type="text"
+                                placeholder="thyroid issues, PCOS..."
+                              />
+                            </label>
+                            <label class="demo-field">
+                              <span class="demo-field-label"
+                                >Medication</span
+                              >
+                              <input
+                                class="demo-input"
+                                type="text"
+                                placeholder="e.g. hormonal treatment"
+                              />
+                            </label>
+                          </div>
+                        </div>
+
+                        <div class="demo-section">
+                          <h3 class="demo-section-title">Your cycle</h3>
+                          <div class="demo-field-grid">
+                            <label class="demo-field">
+                              <span class="demo-field-label"
+                                >Last period started on</span
+                              >
+                              <input
+                                class="demo-input"
+                                type="date"
+                              />
+                            </label>
+                            <label class="demo-field">
+                              <span class="demo-field-label"
+                                >Average cycle length</span
+                              >
+                              <select class="demo-input">
+                                <option>28 days</option>
+                                <option>26 days</option>
+                                <option>30 days</option>
+                                <option>Irregular / not sure</option>
+                              </select>
+                            </label>
+                            <label class="demo-field">
+                              <span class="demo-field-label"
+                                >Period usually lasts</span
+                              >
+                              <select class="demo-input">
+                                <option>3 days</option>
+                                <option>4 days</option>
+                                <option>5 days</option>
+                                <option>6+ days</option>
+                              </select>
+                            </label>
+                          </div>
+                        </div>
+
+                        <div class="demo-actions-vertical">
+                          <button
+                            class="btn btn-primary btn-fullwidth"
+                            data-next-screen="4"
+                          >
+                            Calculate my phase
+                          </button>
+                        </div>
+                      </div>
+                    </section>
+
+                    <!-- Screen 4 – Habits (nutrition & training) -->
+                    <section class="demo-screen" data-screen="4">
+                      <header class="demo-screen-header">
+                        <p class="demo-eyebrow">Step 2 · Your baseline</p>
+                        <h2 class="demo-title-small">Your habits</h2>
+                        <p class="demo-subtitle">
+                          A quick snapshot of how you eat and train so plans can
+                          match your reality.
+                        </p>
+                      </header>
+                      <div class="demo-screen-body demo-screen-body-scroll">
+                        <div class="demo-section">
+                          <h3 class="demo-section-title">Nutrition basics</h3>
+                            <div class="demo-field-grid">
+                            <label class="demo-field">
+                              <span class="demo-field-label">
+                                What type of diet do you follow?
+                              </span>
+                              <select class="demo-input">
+                                <option>Flexible / no specific diet</option>
+                                <option>Mediterranean</option>
+                                <option>Vegetarian</option>
+                                <option>Vegan</option>
+                                <option>Low carb</option>
+                                <option>Other</option>
+                              </select>
+                            </label>
+                            <label class="demo-field">
+                              <span class="demo-field-label">
+                                Allergies or intolerances
+                              </span>
+                              <input
+                                class="demo-input"
+                                type="text"
+                                placeholder="e.g. gluten, lactose, nuts"
+                              />
+                            </label>
+                            <label class="demo-field">
+                              <span class="demo-field-label">
+                                Supplements you currently take
+                              </span>
+                              <input
+                                class="demo-input"
+                                type="text"
+                                placeholder="e.g. iron, omega‑3, vitamin D"
+                              />
+                            </label>
+                            <label class="demo-field">
+                              <span class="demo-field-label">
+                                Meals per day (including snacks)
+                              </span>
+                              <input
+                                class="demo-input"
+                                type="number"
+                                min="1"
+                                max="8"
+                                placeholder="5"
+                              />
+                            </label>
+                            <label class="demo-field">
+                              <span class="demo-field-label">
+                                Foods you prefer to avoid
+                              </span>
+                              <input
+                                class="demo-input"
+                                type="text"
+                                placeholder="e.g. fried food, sugary drinks"
+                              />
+                            </label>
+                          </div>
+                        </div>
+
+                        <div class="demo-section">
+                          <h3 class="demo-section-title">Training basics</h3>
+                         
+                          <div class="demo-field-grid">
+                            <label class="demo-field">
+                              <span class="demo-field-label">
+                                Days per week you exercise
+                              </span>
+                              <input
+                                class="demo-input"
+                                type="number"
+                                min="0"
+                                max="7"
+                                placeholder="3"
+                              />
+                            </label>
+                            <label class="demo-field">
+                              <span class="demo-field-label">
+                                Typical session length (minutes)
+                              </span>
+                              <input
+                                class="demo-input"
+                                type="number"
+                                min="10"
+                                max="180"
+                                placeholder="45–60"
+                              />
+                            </label>
+                            <label class="demo-field">
+                              <span class="demo-field-label">
+                                Main types of exercise
+                              </span>
+                              <input
+                                class="demo-input"
+                                type="text"
+                                placeholder="e.g. running, strength training, yoga"
+                              />
+                            </label>
+                            <label class="demo-field">
+                              <span class="demo-field-label">
+                                Any injuries or movement limits
+                              </span>
+                              <input
+                                class="demo-input"
+                                type="text"
+                                placeholder="e.g. knee pain, back issues"
+                              />
+                            </label>
+                          </div>
+                        </div>
+
+                        <div class="demo-actions-vertical">
+                          <button
+                            class="btn btn-primary btn-fullwidth"
+                            data-next-screen="5"
+                          >
+                            Continue
+                          </button>
+                        </div>
+                      </div>
+                    </section>
+
+                    <!-- Screen 5 – Today view -->
+                    <section class="demo-screen" data-screen="5">
+                      <header class="demo-screen-header">
+                        <p class="demo-eyebrow">Today</p>
+                        <h2 class="demo-title-small">
+                          Your cycle today
+                        </h2>
+                        <p class="demo-subtitle">
+                          See where you are in your cycle and jump straight to
+                          what matters most right now.
+                        </p>
+                      </header>
+                      <div class="demo-screen-body demo-screen-body-scroll">
+                        <div class="today-phase">
+                          <div class="today-phase-ring">
+                            <div class="today-phase-inner">
+                              <span class="today-phase-label">Day 9</span>
+                              <span class="today-phase-phase">Early follicular</span>
+                              <span class="today-phase-helper">Energy rising</span>
+                            </div>
+                          </div>
+                          <p class="today-phase-caption">
+                            Track28 maps your whole month so training, nutrition
+                            and planning stay in sync with your physiology.
+                          </p>
+                        </div>
+
+                        <div class="today-actions">
+                          <button
+                            class="today-action-card"
+                            type="button"
+                            data-goto-screen="8"
+                          >
+                            <span class="today-action-icon">🍽️</span>
+                            <span class="today-action-text">
+                              <span class="today-action-label">My diet</span>
+                              <span class="today-action-sub">
+                                See today’s example menu
+                              </span>
+                            </span>
+                          </button>
+
+                          <button
+                            class="today-action-card"
+                            type="button"
+                            data-goto-screen="7"
+                          >
+                            <span class="today-action-icon">🏋️‍♀️</span>
+                            <span class="today-action-text">
+                              <span class="today-action-label">My training</span>
+                              <span class="today-action-sub">
+                                Open the guided workout
+                              </span>
+                            </span>
+                          </button>
+
+                          <button
+                            class="today-action-card"
+                            type="button"
+                            data-goto-screen="6"
+                          >
+                            <span class="today-action-icon">✏️</span>
+                            <span class="today-action-text">
+                              <span class="today-action-label">
+                                Daily check-in
+                              </span>
+                              <span class="today-action-sub">
+                                Log energy, sleep, symptoms and flow
+                              </span>
+                            </span>
+                          </button>
+                        </div>
+                      </div>
+                    </section>
+
+                    <!-- Screen 6 – Daily check-in -->
+                    <section class="demo-screen" data-screen="6">
+                      <header class="demo-screen-header">
+                        <p class="demo-eyebrow">Today</p>
+                        <h2 class="demo-title-small">Daily check-in</h2>
+                        <p class="demo-subtitle">
+                          A quick, structured way to log how you feel so your
+                          plan can adapt over time.
+                        </p>
+                      </header>
+                      <div class="demo-screen-body demo-screen-body-scroll">
+                        <div class="demo-section">
+                          <h3 class="demo-section-title">Energy</h3>
+                          <label class="demo-field demo-field-inline">
+                            <span class="demo-field-label">How is your energy?</span>
+                            <input
+                              class="demo-range"
+                              type="range"
+                              min="1"
+                              max="5"
+                              value="4"
+                            />
+                          </label>
+                        </div>
+
+                        <div class="demo-section">
+                          <h3 class="demo-section-title">Sleep</h3>
+                          <div class="demo-field-grid">
+                            <label class="demo-field">
+                              <span class="demo-field-label">Hours slept</span>
+                              <input
+                                class="demo-input"
+                                type="number"
+                                placeholder="7.5"
+                              />
+                            </label>
+                            <label class="demo-field">
+                              <span class="demo-field-label"
+                                >Sleep quality</span
+                              >
+                              <input
+                                class="demo-range"
+                                type="range"
+                                min="1"
+                                max="5"
+                                value="4"
+                              />
+                            </label>
+                          </div>
+                        </div>
+
+                        <div class="demo-section">
+                          <h3 class="demo-section-title">Exercise</h3>
+                          <div class="demo-field-grid">
+                            <label class="demo-field">
+                              <span class="demo-field-label"
+                                >Did you train today?</span
+                              >
+                              <select class="demo-input">
+                                <option>Yes</option>
+                                <option>No</option>
+                              </select>
+                            </label>
+                            <label class="demo-field">
+                              <span class="demo-field-label">Type</span>
+                              <select class="demo-input">
+                                <option>Strength</option>
+                                <option>Cardio (easy)</option>
+                                <option>HIIT</option>
+                                <option>Yoga / mobility</option>
+                                <option>Rest day</option>
+                              </select>
+                            </label>
+                            <label class="demo-field">
+                              <span class="demo-field-label"
+                                >Perceived intensity</span
+                              >
+                              <input
+                                class="demo-range"
+                                type="range"
+                                min="1"
+                                max="5"
+                                value="3"
+                              />
+                            </label>
+                          </div>
+                        </div>
+
+                        <div class="demo-section">
+                          <h3 class="demo-section-title">Stress</h3>
+                          <label class="demo-field demo-field-inline">
+                            <span class="demo-field-label">Stress level</span>
+                            <input
+                              class="demo-range"
+                              type="range"
+                              min="1"
+                              max="5"
+                              value="3"
+                            />
+                          </label>
+                        </div>
+
+                        <div class="demo-section">
+                          <h3 class="demo-section-title">Symptoms &amp; flow</h3>
+                          <div class="demo-field-grid symptoms-grid">
+                            <div class="demo-field">
+                              <div class="symptom-grid">
+                                <div class="symptom-category">
+                                  <p class="symptom-category-title">Mood</p>
+                                  <div class="symptom-options">
+                                    <button
+                                      type="button"
+                                      class="symptom-circle symptom-circle-active"
+                                    >
+                                      <span class="symptom-circle-icon">🙂</span>
+                                      <span class="symptom-circle-label">
+                                        Calm
+                                      </span>
+                                    </button>
+                                    <button type="button" class="symptom-circle">
+                                      <span class="symptom-circle-icon">😊</span>
+                                      <span class="symptom-circle-label">
+                                        Happy
+                                      </span>
+                                    </button>
+                                    <button type="button" class="symptom-circle">
+                                      <span class="symptom-circle-icon">😔</span>
+                                      <span class="symptom-circle-label">
+                                        Low mood
+                                      </span>
+                                    </button>
+                                    <button type="button" class="symptom-circle">
+                                      <span class="symptom-circle-icon">😤</span>
+                                      <span class="symptom-circle-label">
+                                        Irritable
+                                      </span>
+                                    </button>
+                                    <button type="button" class="symptom-circle">
+                                      <span class="symptom-circle-icon">😌</span>
+                                      <span class="symptom-circle-label">
+                                        Relaxed
+                                      </span>
+                                    </button>
+                                    <button type="button" class="symptom-circle">
+                                      <span class="symptom-circle-icon">😰</span>
+                                      <span class="symptom-circle-label">
+                                        Anxious
+                                      </span>
+                                    </button>
+                                  </div>
+                                </div>
+
+                                <div class="symptom-category">
+                                  <p class="symptom-category-title">Pain</p>
+                                  <div class="symptom-options">
+                                    <button type="button" class="symptom-circle">
+                                      <span class="symptom-circle-icon">🙂</span>
+                                      <span class="symptom-circle-label">
+                                        No pain
+                                      </span>
+                                    </button>
+                                    <button type="button" class="symptom-circle">
+                                      <span class="symptom-circle-icon">⚡</span>
+                                      <span class="symptom-circle-label">
+                                        Cramps
+                                      </span>
+                                    </button>
+                                    <button type="button" class="symptom-circle">
+                                      <span class="symptom-circle-icon">🤕</span>
+                                      <span class="symptom-circle-label">
+                                        Headache
+                                      </span>
+                                    </button>
+                                    <button type="button" class="symptom-circle">
+                                      <span class="symptom-circle-icon">😣</span>
+                                      <span class="symptom-circle-label">
+                                        Back pain
+                                      </span>
+                                    </button>
+                                    <button type="button" class="symptom-circle">
+                                      <span class="symptom-circle-icon">🫀</span>
+                                      <span class="symptom-circle-label">
+                                        Breast pain
+                                      </span>
+                                    </button>
+                                    <button type="button" class="symptom-circle">
+                                      <span class="symptom-circle-icon">🤢</span>
+                                      <span class="symptom-circle-label">
+                                        Nausea
+                                      </span>
+                                    </button>
+                                  </div>
+                                </div>
+
+                                <div class="symptom-category">
+                                  <p class="symptom-category-title">
+                                    Period flow today
+                                  </p>
+                                  <div class="symptom-options">
+                                    <button
+                                      type="button"
+                                      class="symptom-circle symptom-circle-active"
+                                    >
+                                      <span class="symptom-circle-icon">💧</span>
+                                      <span class="symptom-circle-label">
+                                        Light
+                                      </span>
+                                    </button>
+                                    <button type="button" class="symptom-circle">
+                                      <span class="symptom-circle-icon">💦</span>
+                                      <span class="symptom-circle-label">
+                                        Medium
+                                      </span>
+                                    </button>
+                                    <button type="button" class="symptom-circle">
+                                      <span class="symptom-circle-icon">🌊</span>
+                                      <span class="symptom-circle-label">
+                                        Heavy
+                                      </span>
+                                    </button>
+                                  </div>
+                                </div>
+                              </div>
+                            </div>
+                          </div>
+                        </div>
+
+                        <div class="demo-actions-vertical">
+                          <button
+                            class="btn btn-primary btn-fullwidth"
+                            type="button"
+                            data-checkin-complete="true"
+                          >
+                            Save check-in
+                          </button>
+                          <p class="demo-footnote" data-checkin-message>
+                            Your check-in helps Track28 refine training,
+                            nutrition and energy guidance over time.
+                          </p>
+                        </div>
+                      </div>
+                    </section>
+
+                    <!-- Screen 7 – Training plan -->
+                    <section class="demo-screen" data-screen="7">
+                      <header class="demo-screen-header">
+                        <p class="demo-eyebrow">Training</p>
+                        <h2 class="demo-title-small">Today’s plan</h2>
+                        <p class="demo-subtitle">
+                          Lower-body strength session tuned to your current
+                          phase and energy.
+                        </p>
+                      </header>
+                      <div class="demo-screen-body demo-screen-body-scroll">
+                        <article class="demo-card demo-card-tight demo-training-card">
+                          <div class="demo-card-row">
+                            <div>
+                              <p class="demo-card-tag">Strength · Lower body</p>
+                              <p class="demo-card-meta">
+                                40 minutes · Medium intensity
+                              </p>
+                            </div>
+                            <span class="demo-tag-phase">Early follicular</span>
+                          </div>
+
+                          <div class="exercise-steps">
+                            <div class="exercise-step">
+                              <figure class="exercise-step-media">
+                                <img
+                                  src="Images/Ejercicio1.png"
+                                  alt="Warm-up exercise"
+                                />
+                              </figure>
+                              <div class="exercise-step-text">
+                                <div class="exercise-step-header">
+                                  <span class="exercise-step-number">1</span>
+                                  <span class="exercise-step-title">
+                                    Warm-up
+                                  </span>
+                                </div>
+                                <p class="exercise-step-body">
+                                  Duration: 5–8 minutes.
+                                </p>
+                                <p class="exercise-step-meta">
+                                  Includes joint mobility and 3 minutes of easy
+                                  cardio.
+                                </p>
+                              </div>
+                            </div>
+
+                            <div class="exercise-step">
+                              <figure class="exercise-step-media">
+                                <img
+                                  src="Images/Ejercicio2.png"
+                                  alt="Squats"
+                                />
+                              </figure>
+                              <div class="exercise-step-text">
+                                <div class="exercise-step-header">
+                                  <span class="exercise-step-number">2</span>
+                                  <span class="exercise-step-title">
+                                    Squats
+                                  </span>
+                                </div>
+                                <p class="exercise-step-body">
+                                  Sets: 3 x Reps: 8–10.
+                                </p>
+                                <p class="exercise-step-meta">
+                                  Rest 60–90 seconds between sets.
+                                </p>
+                              </div>
+                            </div>
+
+                            <div class="exercise-step">
+                              <figure class="exercise-step-media">
+                                <img
+                                  src="Images/Ejercicio3.png"
+                                  alt="Romanian deadlifts"
+                                />
+                              </figure>
+                              <div class="exercise-step-text">
+                                <div class="exercise-step-header">
+                                  <span class="exercise-step-number">3</span>
+                                  <span class="exercise-step-title">
+                                    Romanian deadlifts
+                                  </span>
+                                </div>
+                                <p class="exercise-step-body">
+                                  Sets: 3 x Reps: 10–12.
+                                </p>
+                                <p class="exercise-step-meta">
+                                  Choose a weight you can control for every rep.
+                                </p>
+                              </div>
+                            </div>
+
+                            <div class="exercise-step">
+                              <figure class="exercise-step-media">
+                                <img
+                                  src="Images/Ejercicio4.png"
+                                  alt="Glute bridges and stretching"
+                                />
+                              </figure>
+                              <div class="exercise-step-text">
+                                <div class="exercise-step-header">
+                                  <span class="exercise-step-number">4</span>
+                                  <span class="exercise-step-title">
+                                    Glute bridges + cool-down
+                                  </span>
+                                </div>
+                                <p class="exercise-step-body">
+                                  Glute bridges: 3 × 12–15 reps.
+                                </p>
+                                <p class="exercise-step-meta">
+                                  Then 3–5 minutes of gentle stretching to cool
+                                  down.
+                                </p>
+                              </div>
+                            </div>
+                          </div>
+
+                          <p class="demo-footnote">
+                            If you notice cramps or fatigue, reduce the load,
+                            extend rest or switch to lighter movement.
+                          </p>
+                        </article>
+                      </div>
+                    </section>
+
+                    <!-- Screen 8 – Daily menu -->
+                    <section class="demo-screen" data-screen="8">
+                      <header class="demo-screen-header">
+                        <p class="demo-eyebrow">Nutrition</p>
+                        <h2 class="demo-title-small">Today’s menu</h2>
+                        <p class="demo-subtitle">
+                          An example day that supports stable energy and your
+                          current phase.
+                        </p>
+                      </header>
+                      <div class="demo-screen-body demo-screen-body-scroll">
+                        <article class="demo-card demo-card-tight demo-food-card">
+                          <div class="demo-food-content">
+                            <h3 class="demo-card-title">Breakfast</h3>
+                            <p class="demo-card-meta">
+                              Start with protein and carbohydrates
+                            </p>
+                            <ul class="demo-card-list">
+                              <li>
+                                1 cup of coffee or tea with no added sugar.
+                              </li>
+                              <li>
+                                1–2 slices of wholegrain toast with 40–60 g of
+                                lean protein (for example ham or turkey).
+                              </li>
+                              <li>
+                                1 glass (150–200 ml) of fruit juice or 1 piece
+                                of fresh fruit.
+                              </li>
+                            </ul>
+                          </div>
+                          <figure class="demo-food-media">
+                            <img
+                              src="Images/Comida1.png"
+                              alt="Desayuno con café, tostada y zumo"
+                            />
+                          </figure>
+                        </article>
+
+                        <article class="demo-card demo-card-tight demo-food-card">
+                          <div class="demo-food-content">
+                            <h3 class="demo-card-title">Lunch</h3>
+                            <p class="demo-card-meta">
+                              Balanced plate to support training and focus
+                            </p>
+                            <ul class="demo-card-list">
+                              <li>
+                                120–150 g of protein (salmon, chicken, legumes
+                                or tofu).
+                              </li>
+                              <li>
+                                1 cup of cooked rice or other grain (quinoa,
+                                couscous, wholegrain pasta).
+                              </li>
+                              <li>
+                                1–2 servings of vegetables (salad or sautéed/
+                                roasted vegetables).
+                              </li>
+                            </ul>
+                          </div>
+                          <figure class="demo-food-media">
+                            <img
+                              src="Images/Comida2.png"
+                              alt="Comida con proteína y arroz"
+                            />
+                          </figure>
+                        </article>
+
+                        <article class="demo-card demo-card-tight demo-food-card">
+                          <div class="demo-food-content">
+                            <h3 class="demo-card-title">Dinner</h3>
+                            <p class="demo-card-meta">
+                              Light but satisfying to support recovery
+                            </p>
+                            <ul class="demo-card-list">
+                              <li>
+                                100–130 g of lean protein (chicken, white fish,
+                                tofu, eggs).
+                              </li>
+                              <li>
+                                1 small serving of carbohydrates (1 medium
+                                baked potato or ½ cup of rice/pasta).
+                              </li>
+                              <li>
+                                At least 1 cup of steamed or roasted vegetables.
+                              </li>
+                            </ul>
+                          </div>
+                          <figure class="demo-food-media">
+                            <img
+                              src="Images/Comida3.png"
+                              alt="Cena ligera con proteína y patatas"
+                            />
+                          </figure>
+                        </article>
+
+                        <p class="demo-footnote">
+                          In the full app, menus adapt to your goals, cycle
+                          phase, preferences and constraints.
+                        </p>
+
+                      </div>
+                    </section>
+                  </div>
+
+                  <div class="demo-phone-footer">
+                    <button
+                      class="demo-nav-btn"
+                      type="button"
+                      data-nav="back"
+                    >
+                      Back
+                    </button>
+                    <div class="demo-dots">
+                      <span class="demo-dot demo-dot-active"></span>
+                      <span class="demo-dot"></span>
+                      <span class="demo-dot"></span>
+                      <span class="demo-dot"></span>
+                      <span class="demo-dot"></span>
+                      <span class="demo-dot"></span>
+                      <span class="demo-dot"></span>
+                      <span class="demo-dot"></span>
+                    </div>
+                    <button
+                      class="demo-nav-btn demo-nav-primary"
+                      type="button"
+                      data-nav="next"
+                    >
+                      Next
+                    </button>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+      </main>
+
+      <footer class="site-footer">
+        <div class="shell footer-shell">
+          <p class="footer-text">
+            Track28 · Cycle-aware wellness for women. Demo experience only.
+          </p>
+        </div>
+      </footer>
+    </div>
+
+    <script src="demo.js" defer></script>
+  </body>
+</html>
+

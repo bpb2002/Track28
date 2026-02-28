@@ -1,0 +1,281 @@
+<!doctype html> 
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Track28 • How it works</title>
+  <link rel="stylesheet" href="styles.css" />
+
+  <style>
+    @media (min-width: 901px) {
+      .inside-grid { align-items: stretch !important; }
+
+      .steps-column{
+        height: 640px;
+        display:flex;
+        flex-direction:column;
+        justify-content:flex-start;
+        gap: 22px; /* espacio entre cajas */
+      }
+
+      .phone-wrap { align-self: flex-start; }
+
+      .phone-fixed{
+        width:min(360px,100%);
+        height:640px;
+        aspect-ratio:auto;
+      }
+    }
+
+    @media (max-width: 900px) {
+      .steps-column { height:auto; }
+      .phone-fixed { height:auto; aspect-ratio: 9 / 16; }
+    }
+  </style>
+</head>
+
+<body>
+  <div class="page">
+
+    <!-- HEADER -->
+    <header class="site-header">
+      <div class="shell nav-shell">
+        <a class="brand" href="index.html">
+          <div class="brand-mark">
+            <img src="Images/Logo.png" alt="Track28 logo" class="brand-mark-logo">
+          </div>
+          <div class="brand-text">
+            <div class="brand-name">TRACK28</div>
+            <div class="brand-tagline">Cycle-aware wellness</div>
+          </div>
+        </a>
+
+        <nav class="nav">
+          <a class="nav-link" href="index.html">Overview</a>
+          <a class="nav-link nav-link-active" href="how-it-works.html">How it works</a>
+          <a class="nav-link" href="pricing.html">Pricing</a>
+          <a class="nav-link" href="demo.html">Demo</a>
+        </nav>
+      </div>
+    </header>
+
+    <main>
+
+      <!-- HERO -->
+      <section class="hero hero-subpage">
+        <div class="shell">
+          <div class="hero-content" style="max-width: 980px; margin: 0 auto; text-align: center;">
+            <p class="hero-eyebrow">How it works</p>
+
+            <h1 style="margin:0; font-size: clamp(3.2rem, 6vw, 4.8rem); line-height: 1.02;">
+              From tracking to
+              <br>
+              <span style="color: var(--color-primary); font-weight: 750;">actionable</span>
+              <span style="
+                background: linear-gradient(120deg,#7c72e6,#f3a0c0);
+                -webkit-background-clip:text;
+                background-clip:text;
+                -webkit-text-fill-color:transparent;
+                font-weight:750;">guidance</span>
+            </h1>
+
+            <p class="hero-description" style="max-width: 860px; margin: 20px auto 0;">
+              Track28 connects hormonal rhythm with daily decisions — nutrition,
+              training, productivity and recovery — through structured data and adaptive plans.
+            </p>
+
+            <div class="hero-pill-row" style="justify-content:center; margin-top: 16px;">
+              <span class="hero-pill">Cycle-aware</span>
+              <span class="hero-pill hero-pill-soft">Personalized</span>
+              <span class="hero-pill hero-pill-soft">Adaptive over time</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- INSIDE THE APP -->
+      <section class="section" style="background: linear-gradient(135deg, rgba(124,114,230,0.10), rgba(124,114,230,0.04));">
+        <div class="shell">
+
+          <div class="section-header" style="text-align:left;">
+            <p class="section-kicker">Inside the app</p>
+            <h2 class="section-title">A simple 3-step flow.</h2>
+            <p class="section-description">
+              Baseline → Today → Plans.
+            </p>
+          </div>
+
+          <div class="ai-demo inside-grid" style="align-items: flex-start;">
+
+            <!-- LEFT: STEPS -->
+            <div class="steps-column">
+
+              <!-- STEP 1 -->
+              <article class="card">
+                <p class="section-kicker">Step 1</p>
+                <h3 class="card-title">Baseline</h3>
+                <p class="card-text">
+                  Basic profile, cycle info and habits to personalize everything from day one.
+                </p>
+
+                <ul class="feature-list" style="margin-top:10px; padding-left:18px;">
+                  <li>About you + health notes</li>
+                  <li>Cycle setup</li>
+                  <li>Nutrition & training habits</li>
+                </ul>
+              </article>
+
+              <!-- STEP 2 -->
+              <article class="card">
+                <p class="section-kicker">Step 2</p>
+                <h3 class="card-title">Today</h3>
+                <p class="card-text">
+                  See your current phase and log how you feel.
+                </p>
+
+                <ul class="feature-list" style="margin-top:10px; padding-left:18px;">
+                  <li>Cycle day + phase</li>
+                  <li>Energy, sleep & stress</li>
+                  <li>Mood & symptoms</li>
+                </ul>
+              </article>
+
+              <!-- STEP 3 -->
+              <article class="card">
+                <p class="section-kicker">Step 3</p>
+                <h3 class="card-title">Plans</h3>
+                <p class="card-text">
+                  Get a workout and menu adapted to your phase and energy.
+                </p>
+
+                <ul class="feature-list" style="margin-top:10px; padding-left:18px;">
+                  <li>Guided training session</li>
+                  <li>Example daily menu</li>
+                </ul>
+              </article>
+
+            </div>
+
+            <!-- RIGHT: STATIC DEMO SCREEN -->
+            <div class="hero-card phone-wrap">
+              <div class="hero-card-inner demo-iphone-wrapper">
+                <div class="demo-phone phone-fixed">
+                  <div class="demo-phone-notch"></div>
+
+                  <div class="demo-phone-screen">
+                    <p class="demo-eyebrow">TODAY</p>
+                    <h2 class="demo-title-small">Your cycle today</h2>
+                    <p class="demo-subtitle">
+                      See where you are in your cycle and jump straight to what matters most right now.
+                    </p>
+
+                    <div class="today-phase">
+                      <div class="today-phase-ring">
+                        <div class="today-phase-inner">
+                          <div class="today-phase-label">Day 9</div>
+                          <div class="today-phase-phase">Early follicular</div>
+                          <div class="today-phase-helper">Energy rising</div>
+                        </div>
+                      </div>
+                    </div>
+
+                    <div class="today-actions">
+                      <div class="today-action-card">
+                        <div class="today-action-icon">🍽️</div>
+                        <div class="today-action-text">
+                          <div class="today-action-label">My diet</div>
+                          <div class="today-action-sub">See today’s example menu</div>
+                        </div>
+                      </div>
+
+                      <div class="today-action-card">
+                        <div class="today-action-icon">🏋️</div>
+                        <div class="today-action-text">
+                          <div class="today-action-label">My training</div>
+                          <div class="today-action-sub">Open the guided workout</div>
+                        </div>
+                      </div>
+
+                      <div class="today-action-card">
+                        <div class="today-action-icon">✏️</div>
+                        <div class="today-action-text">
+                          <div class="today-action-label">Daily check-in</div>
+                          <div class="today-action-sub">Log energy, sleep and symptoms</div>
+                        </div>
+                      </div>
+                    </div>
+
+                    <p class="demo-footnote">
+                      Static preview (non-interactive).
+                    </p>
+                  </div>
+
+                  <div class="demo-phone-footer">
+                    <button class="demo-nav-btn" disabled>Back</button>
+                    <div class="demo-dots">
+                      <div class="demo-dot"></div>
+                      <div class="demo-dot demo-dot-active"></div>
+                      <div class="demo-dot"></div>
+                    </div>
+                    <button class="demo-nav-btn demo-nav-primary" disabled>Next</button>
+                  </div>
+
+                </div>
+              </div>
+            </div>
+
+          </div>
+        </div>
+      </section>
+
+      <!-- CORE PRODUCT AT THE END (4 COLUMNS) -->
+      <section class="section">
+        <div class="shell">
+          <div class="section-header">
+            <p class="section-kicker">Core product</p>
+            <h2 class="section-title">Four capabilities working together.</h2>
+          </div>
+
+          <div class="grid" style="grid-template-columns: repeat(4, 1fr); gap:18px;">
+            <article class="card">
+              <h3 class="card-title">Hormonal Data Sync</h3>
+              <p class="card-text">
+                Track cycle signals and lifestyle inputs to translate hormonal rhythm into practical guidance.
+              </p>
+            </article>
+
+            <article class="card">
+              <h3 class="card-title">Tailored Nutrition</h3>
+              <p class="card-text">
+                Weekly meal planning optimized for metabolic health and adjusted to your phase.
+              </p>
+            </article>
+
+            <article class="card">
+              <h3 class="card-title">Dynamic Fitness</h3>
+              <p class="card-text">
+                Daily training suggestions aligned with energy peaks and recovery windows.
+              </p>
+            </article>
+
+            <article class="card">
+              <h3 class="card-title">Predictive Insights</h3>
+              <p class="card-text">
+                An analytics layer that improves personalization as more data is collected.
+              </p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+    </main>
+
+    <footer class="site-footer">
+      <div class="shell footer-shell">
+        <p class="footer-text">© Track28 • Prototype demo for academic presentation</p>
+      </div>
+    </footer>
+
+  </div>
+</body>
+</html>
